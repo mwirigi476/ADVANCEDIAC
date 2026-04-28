@@ -1,0 +1,32 @@
+{
+  "version": "36.0.0",
+  "files": {
+    "be9f8155d64b7ba787de8265217b74fcfee76b98c963b01d410e22d3a5cc2714": {
+      "source": {
+        "path": "..\\asset.be9f8155d64b7ba787de8265217b74fcfee76b98c963b01d410e22d3a5cc2714",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "be9f8155d64b7ba787de8265217b74fcfee76b98c963b01d410e22d3a5cc2714.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "201485e6c95e547f51e7b8085c710779f00e87769efc14877bfebbcd5db813cf": {
+      "source": {
+        "path": "PipelineStackDeployWorkflowDeployment5B7AEED8.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "201485e6c95e547f51e7b8085c710779f00e87769efc14877bfebbcd5db813cf.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}

@@ -1,0 +1,114 @@
+{
+  "version": "36.0.0",
+  "artifacts": {
+    "PipelineStackDeployWorkflowDeployment5B7AEED8.assets": {
+      "type": "cdk:asset-manifest",
+      "properties": {
+        "file": "PipelineStackDeployWorkflowDeployment5B7AEED8.assets.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+      }
+    },
+    "PipelineStackDeployWorkflowDeployment5B7AEED8": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://unknown-account/unknown-region",
+      "properties": {
+        "templateFile": "PipelineStackDeployWorkflowDeployment5B7AEED8.template.json",
+        "terminationProtection": false,
+        "validateOnSynth": true,
+        "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-deploy-role-${AWS::AccountId}-${AWS::Region}",
+        "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-cfn-exec-role-${AWS::AccountId}-${AWS::Region}",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/201485e6c95e547f51e7b8085c710779f00e87769efc14877bfebbcd5db813cf.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
+        "additionalDependencies": [
+          "PipelineStackDeployWorkflowDeployment5B7AEED8.assets"
+        ],
+        "lookupRole": {
+          "arn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-lookup-role-${AWS::AccountId}-${AWS::Region}",
+          "requiresBootstrapStackVersion": 8,
+          "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+        },
+        "stackName": "Deploy-WorkflowDeployment"
+      },
+      "dependencies": [
+        "PipelineStackDeployWorkflowDeployment5B7AEED8.assets"
+      ],
+      "metadata": {
+        "/PipelineStack/Deploy/WorkflowDeployment/AppGreeting/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AppGreeting4455FE37"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/WorkflowTask/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "WorkflowTaskServiceRoleCB3879DC"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/WorkflowTask/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "WorkflowTaskServiceRoleDefaultPolicy849A8BA1"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/WorkflowTask/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "WorkflowTask865FF66C"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/MyStateMachine/Role/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MyStateMachineRoleD59FFEBC"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/MyStateMachine/Role/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MyStateMachineRoleDefaultPolicyE468EB18"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/MyStateMachine/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MyStateMachine6C968CA5"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/Service-principalMap": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ServiceprincipalMap"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/BootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BootstrapVersion"
+          }
+        ],
+        "/PipelineStack/Deploy/WorkflowDeployment/CheckBootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CheckBootstrapVersion"
+          }
+        ]
+      },
+      "displayName": "PipelineStack/Deploy/WorkflowDeployment"
+    }
+  }
+}

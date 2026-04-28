@@ -1,0 +1,20 @@
+{
+  "version": "36.0.0",
+  "files": {
+    "a219cc663ecea50cd2a8fcafe97d837e78b8b65a6bc61260989c833b5bd6f114": {
+      "source": {
+        "path": "PipelineStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "093796422314-eu-north-1": {
+          "bucketName": "cdk-hnb659fds-assets-093796422314-eu-north-1",
+          "objectKey": "a219cc663ecea50cd2a8fcafe97d837e78b8b65a6bc61260989c833b5bd6f114.json",
+          "region": "eu-north-1",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::093796422314:role/cdk-hnb659fds-file-publishing-role-093796422314-eu-north-1"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
